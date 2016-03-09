@@ -28,3 +28,15 @@ Thoughts from our last "lean Mate" meeting in Dortmund:
 * From every type of work, that influences society and is important to oneself, usually follows political interest/ commitment, since one's creation can *always* be abused.
 * Take up the idea, carry it further, and continuously update it.
   * e.g. via open discussions regarding the question "Do we need professional ethics?" ... just like this evening in the context of "lean Mate"
+
+
+**Next**
+* How do we want to approach this broad topic?
+  * look at other crafts
+  * look what other people allready did regarding sw-dev ethics
+    * [FIfF](http://www.fiff.de/)
+  * look into philosphy (with the help of educated friends)
+
+**random thoughts**
+* I guess that almost everybody thinks of themself as a generally good person and therefore justifies "bad" actions with good intentions and good/ important purposes. It may even be so, that those with the best intentions are the most relentless/ ruthless, because they "know" they are doing the right thing.
+* ...
