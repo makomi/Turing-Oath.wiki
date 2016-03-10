@@ -30,16 +30,16 @@ Thoughts from our last "lean Mate" meeting in Dortmund:
   * e.g. via open discussions regarding the question "Do we need professional ethics?" ... just like this evening in the context of "lean Mate"
 
 
-**Next**
+**next steps**
 * How do we want to approach this broad topic?
   * look at other crafts
   * look what other people allready did regarding sw-dev ethics
     * [FIfF](http://www.fiff.de/)
   * look into philosphy (with the help of educated friends)
+* How should we document and share our thoughts---among us and with others?
 
 **random thoughts**
 * I guess that almost everybody thinks of themself as a generally good person and therefore justifies "bad" actions with good intentions and good/ important purposes. It may even be so, that those with the best intentions are the most relentless/ ruthless, because they "know" they are doing the right thing.
-* ...
 
 **related material**
 * [The Programmer's Oath](http://blog.cleancoder.com/uncle-bob/2015/11/18/TheProgrammersOath.html) (software quality)
