@@ -40,3 +40,11 @@ Thoughts from our last "lean Mate" meeting in Dortmund:
 **random thoughts**
 * I guess that almost everybody thinks of themself as a generally good person and therefore justifies "bad" actions with good intentions and good/ important purposes. It may even be so, that those with the best intentions are the most relentless/ ruthless, because they "know" they are doing the right thing.
 * ...
+
+**related material**
+* [The Programmer's Oath](http://blog.cleancoder.com/uncle-bob/2015/11/18/TheProgrammersOath.html) (software quality)
+
+**notes on the Turin Oath**
+* 2.2. (security) "with the intent to cause harm" needs to apply to all of the items before. Security researchers can develop exploits, but not in order to cause harm.
+* Which of the rules would have prevented Dieselgate?
+* I'm missing something like "I swear to use my craft for the betterment of society and humanity as a whole"
