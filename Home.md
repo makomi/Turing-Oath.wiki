@@ -1,2 +1,2 @@
-# 302: moved permanently
+# 301: moved permanently
 see https://www.softwerkskammer.org/wiki/dortmund/professional-ethics
